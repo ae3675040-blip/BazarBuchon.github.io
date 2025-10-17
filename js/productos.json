@@ -1,0 +1,272 @@
+[
+    {
+        "id": "abrigo-01",
+        "titulo": "Abrigo leon",
+        "imagen": "https://i.pinimg.com/736x/1f/40/9f/1f409f7421635571679c1bb018405c0d.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "abrigo-02",
+        "titulo": "Abrigo James",
+        "imagen": "https://i.pinimg.com/736x/e5/18/9d/e5189d8585f297026cdbf2712914ee97.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "abrigo-03",
+        "titulo": "Abrigo Dante",
+        "imagen": "https://i.pinimg.com/1200x/07/84/a6/0784a6a8c63031b46cfa41fd1f09cd20.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "abrigo-04",
+        "titulo": "Abrigo Assassins Cread",
+        "imagen": "https://i.pinimg.com/736x/3c/b1/ed/3cb1ed02c28e65b3013bc8c0bd9fe0c0.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "abrigo-05",
+        "titulo": "Abrigo Chris",
+        "imagen": "https://i.pinimg.com/1200x/e3/1a/0b/e31a0be7475b95e4b24403a80b61cca5.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1800
+    },
+    {
+        "id": "camiseta-01",
+        "titulo": "Camiseta Pepa",
+        "imagen": "https://i.pinimg.com/736x/9c/26/2a/9c262a8c96f45fdf081a1d2594c2c877.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "camiseta-02",
+        "titulo": "Camiseta Los Temerarios",
+        "imagen": "https://i.pinimg.com/1200x/32/33/24/323324809708a2037da43b2114a031d5.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "camiseta-03",
+        "titulo": "Camiseta Mi Rey",
+        "imagen": "https://i.pinimg.com/1200x/35/5f/b8/355fb85ae1964c5072de4c8f890f74b8.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "camiseta-04",
+        "titulo": "Camiseta Gussi",
+        "imagen": "https://i.pinimg.com/1200x/40/2f/fe/402ffe15181fb93c47b0e2ff96ced227.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "camiseta-05",
+        "titulo": "Camiseta Cat",
+        "imagen": "https://i.pinimg.com/1200x/63/94/aa/6394aabc5958003c4e5a1492a731563b.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 100
+    },
+    {
+        "id": "pantalon-01",
+        "titulo": "Pantalón Multicolor",
+        "imagen": "https://i.pinimg.com/736x/78/e5/d3/78e5d3cf42eae12ff5861214ed3f891e.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 100
+    },
+    {
+        "id": "pantalon-02",
+        "titulo": "Pantalón Bolsa de Basura",
+        "imagen": "https://i.pinimg.com/1200x/bc/a0/40/bca040c4c4ca920ccc9159709fe2ef14.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 100
+    },
+    {
+        "id": "pantalon-03",
+        "titulo": "Pantalón Fire",
+        "imagen": "https://i.pinimg.com/1200x/cb/0e/b2/cb0eb24d5d8b3b197127d07f51c2e44d.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 100
+    },
+    {
+        "id": "pantalon-04",
+        "titulo": "Pantalón Mi Reyna",
+        "imagen": "https://i.pinimg.com/736x/75/07/a4/7507a4a9637d226d48c40de85b279426.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-05",
+        "titulo": "Pantalón Sigan Viendo",
+        "imagen": "https://i.pinimg.com/736x/ab/9b/67/ab9b67407c1dfe96790058b84a8b6b76.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-01",
+        "titulo": "Losion Toys Story",
+        "imagen": "https://resources.claroshop.com/medios-plazavip/t1/1712262746IMG9479jpeg?scale=500&qlty=75",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-02",
+        "titulo": "Losion Spongebob",
+        "imagen": "https://cdnx.jumpseller.com/sairam/image/6255455/resize/1200/1200?1565215348",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-03",
+        "titulo": "Losion Royal",
+        "imagen": "https://i.pinimg.com/736x/2f/8c/bb/2f8cbbe37a553cc1a49c5151d7289e99.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-04",
+        "titulo": "Losion Aracnida",
+        "imagen": "https://tse2.mm.bing.net/th/id/OIP.u0wnl_ymChnwReNMg-MgSwHaHa?pid=Api&P=0&h=180",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-05",
+        "titulo": "Losion Z",
+        "imagen": "https://i.pinimg.com/736x/e3/2d/15/e32d153e88564b062f467ec2aa1532f8.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-06",
+        "titulo": "Losion Macqueen",
+        "imagen": "https://perfumeplugkenya.com/wp-content/uploads/disney-disney-cars-lightning-mcqueen-_m_-edt-100-ml.png",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumec"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-01",
+        "titulo": "Perfume Versache",
+        "imagen": "https://i.pinimg.com/1200x/9d/7d/e6/9d7de68e163e6477123c173d4a999f9e.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-02",
+        "titulo": "Perfume Ariana",
+        "imagen": "https://i.pinimg.com/736x/ac/c9/9b/acc99bbab0eb4e1e45aa6b5d728a6cde.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-03",
+        "titulo": "Perfume Jean Paul",
+        "imagen": "https://i.pinimg.com/736x/e6/7f/62/e67f62ab2c3109cbfdb5ecf646a82e6f.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-04",
+        "titulo": "Perfume Paris Hilton",
+        "imagen": "https://i.pinimg.com/736x/d7/c3/a6/d7c3a613aa2bde432afff3d909d16ab8.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-05",
+        "titulo": "Perfume Lacoste",
+        "imagen": "https://i.pinimg.com/736x/91/fa/33/91fa330d003bcfbd0cc178e71e524186.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    },
+    {
+        "id": "perfume-06",
+        "titulo": "Perfume Valentino",
+        "imagen": "https://media.glamour.mx/photos/623e20cd5aabc0cb5b7d21c4/master/w_1600%2Cc_limit/perfumesconaromaamaderas4.jpg",
+        "categoria": {
+            "nombre": "Perfumes",
+            "id": "perfumed"
+        },
+        "precio": 100
+    }
+]
